@@ -70,7 +70,7 @@ window.PORTFOLIO = {
        - autoIcon: false  → tắt tự lấy icon cho app đó                        */
   projects: [
     { id: "eib", icon: "EIB", color: "#0a4da2", name: "Eximbank Mobile Banking", client: "Eximbank", when: "Jun 2025 – now",
-      domain: "Banking · Fintech · eTax", team: 8, role: "Senior Mobile Developer", views: ["mobile", "lead"],
+      domain: "Banking · Fintech · eTax", team: 25, role: "Senior Mobile Developer", views: ["mobile", "lead"],
       highlights: [
         "Builds and enhances the Personal and Business customer banking apps, owning the **e-Tax** feature set",
         "Ships releases to the App Store and Google Play through Fastlane and GitLab Auto DevOps",
@@ -112,7 +112,7 @@ window.PORTFOLIO = {
       tags: ["UAT", "URD", "Process design", "Procurement"] },
 
     { id: "vipo", icon: "Vi", color: "#e3262e", name: "Vipo", client: "Viettel Post", when: "Sep 2024 – Jun 2025",
-      domain: "E-commerce · Transactions", team: 3, role: "Mobile Team Leader", views: ["mobile", "lead"],
+      domain: "E-commerce · Transactions", team: 8, role: "Mobile Team Leader", views: ["mobile", "lead"],
       highlights: [
         "Extracted a module of a larger app into a **standalone app**: decoupled dependencies, refactored the architecture and set up independent release pipelines",
         "Led code reviews and cut app load time by **20%**",
@@ -125,7 +125,7 @@ window.PORTFOLIO = {
       tags: ["Flutter", "BLoC", "get_it", "Firebase", "Fastlane", "GitHub Actions"] },
 
     { id: "vtp", icon: "VTP", color: "#ee0033", name: "Viettel Post", client: "Viettel Post", when: "Sep 2024 – Jun 2025",
-      domain: "Logistics · Transactions", team: 7, role: "Senior Mobile Developer", views: ["mobile", "lead"],
+      domain: "Logistics · Transactions", team: 12, role: "Senior Mobile Developer", views: ["mobile", "lead"],
       highlights: [
         "Revamped the app with the UX/UI team: store rating rose from **2.4 to 4.7** on Google Play and **4.6** on the App Store",
         "Estimated effort and feasibility for new features, proposed technical solutions",
@@ -162,7 +162,7 @@ window.PORTFOLIO = {
       tags: ["React Native", "Redux Saga", "Firebase", "Google Maps", "Fastlane"] },
 
     { id: "pople", icon: "PW", color: "#00a3a3", name: "POPLE WORLD", client: "UPTEMPO · VERYWORDS", when: "Aug 2023 – Nov 2023",
-      domain: "Mobility · EV charging", team: 3, role: "Flutter Developer", views: ["mobile"],
+      domain: "Mobility · EV charging", team: 5, role: "Flutter Developer", views: ["mobile"],
       highlights: [
         "Built an app for EV drivers to manage their vehicles and find charging stations on Google Maps",
         "Delivered on Android and iOS and published to both stores"
@@ -173,7 +173,7 @@ window.PORTFOLIO = {
       tags: ["Flutter", "GetX", "BLoC", "Google Maps SDK", "Firebase", "Fastlane"] },
 
     { id: "chg", icon: "CS", color: "#2b7de9", name: "Charging Station", client: "Humax Vina · Byclip", when: "Jun 2022 – Aug 2023",
-      domain: "Mobility · EV charging", team: 3, role: "Mobile Team Leader", views: ["mobile", "lead"],
+      domain: "Mobility · EV charging", team: 5, role: "Mobile Team Leader", views: ["mobile", "lead"],
       highlights: [
         "Led the team behind an app to register and manage EV charging stations and find them on a map",
         "Planned the work, split tasks and tracked delivery and documents",
@@ -190,7 +190,7 @@ window.PORTFOLIO = {
       tags: ["Swift", "SwiftUI", "MVVM", "CoreBluetooth", "SignalR", "Firebase Messaging"] },
 
     { id: "jax", icon: "J", color: "#e8501e", name: "Jaxtina English", client: "Jaxtina", when: "Jun 2022 – Jun 2023",
-      domain: "EdTech · English learning", team: 3, role: "Mobile Developer", views: ["mobile"],
+      domain: "EdTech · English learning", team: 5, role: "Mobile Developer", views: ["mobile"],
       highlights: [
         "Built learning and test features for reading, listening, speaking and writing, including games and contests",
         "Fixed legacy bugs and published to both stores"
